@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-25T16:21:37+00:00",
+  "geradoEm": "2026-12-26T15:36:14+00:00",
   "modeloVersao": "baseline-lognormal-v0",
   "toleranciaPp": 2.0,
   "previsoes": [
@@ -10,7 +10,7 @@
       "preco_referencia": 41.04,
       "vol_anual": 0.2839,
       "limiar_recalculo": 0.0145,
-      "calculado_em": "2026-12-25T16:21:37+00:00",
+      "calculado_em": "2026-12-26T15:36:14+00:00",
       "modelo_versao": "baseline-lognormal-v0",
       "gatilho": "agendado"
     },
@@ -21,7 +21,7 @@
       "preco_referencia": 55.1,
       "vol_anual": 0.2679,
       "limiar_recalculo": 0.0137,
-      "calculado_em": "2026-12-25T16:21:37+00:00",
+      "calculado_em": "2026-12-26T15:36:14+00:00",
       "modelo_versao": "baseline-lognormal-v0",
       "gatilho": "agendado"
     },
@@ -32,7 +32,7 @@
       "preco_referencia": 39.23,
       "vol_anual": 0.2738,
       "limiar_recalculo": 0.014,
-      "calculado_em": "2026-12-25T16:21:37+00:00",
+      "calculado_em": "2026-12-26T15:36:14+00:00",
       "modelo_versao": "baseline-lognormal-v0",
       "gatilho": "agendado"
     },
@@ -43,7 +43,7 @@
       "preco_referencia": 8.96,
       "vol_anual": 0.9466,
       "limiar_recalculo": 0.0553,
-      "calculado_em": "2026-12-25T16:21:37+00:00",
+      "calculado_em": "2026-12-26T15:36:14+00:00",
       "modelo_versao": "baseline-lognormal-v0",
       "gatilho": "agendado"
     }
