@@ -1,16 +1,16 @@
 {
-  "geradoEm": "2026-12-26T15:36:14+00:00",
+  "geradoEm": "2026-12-27T15:58:27+00:00",
   "modeloVersao": "baseline-lognormal-v0",
   "toleranciaPp": 2.0,
   "previsoes": [
     {
       "ticker": "PETR4",
-      "probabilidade": 0.4436,
+      "probabilidade": 0.4435,
       "horizonte_meses": 12,
       "preco_referencia": 41.04,
-      "vol_anual": 0.2839,
-      "limiar_recalculo": 0.0145,
-      "calculado_em": "2026-12-26T15:36:14+00:00",
+      "vol_anual": 0.2841,
+      "limiar_recalculo": 0.0146,
+      "calculado_em": "2026-12-27T15:58:27+00:00",
       "modelo_versao": "baseline-lognormal-v0",
       "gatilho": "agendado"
     },
@@ -19,31 +19,31 @@
       "probabilidade": 0.4467,
       "horizonte_meses": 12,
       "preco_referencia": 55.1,
-      "vol_anual": 0.2679,
+      "vol_anual": 0.2682,
       "limiar_recalculo": 0.0137,
-      "calculado_em": "2026-12-26T15:36:14+00:00",
+      "calculado_em": "2026-12-27T15:58:27+00:00",
       "modelo_versao": "baseline-lognormal-v0",
       "gatilho": "agendado"
     },
     {
       "ticker": "ITUB4",
-      "probabilidade": 0.4456,
+      "probabilidade": 0.4455,
       "horizonte_meses": 12,
       "preco_referencia": 39.23,
-      "vol_anual": 0.2738,
+      "vol_anual": 0.2739,
       "limiar_recalculo": 0.014,
-      "calculado_em": "2026-12-26T15:36:14+00:00",
+      "calculado_em": "2026-12-27T15:58:27+00:00",
       "modelo_versao": "baseline-lognormal-v0",
       "gatilho": "agendado"
     },
     {
       "ticker": "MGLU3",
-      "probabilidade": 0.318,
+      "probabilidade": 0.3178,
       "horizonte_meses": 12,
       "preco_referencia": 8.96,
-      "vol_anual": 0.9466,
-      "limiar_recalculo": 0.0553,
-      "calculado_em": "2026-12-26T15:36:14+00:00",
+      "vol_anual": 0.9476,
+      "limiar_recalculo": 0.0554,
+      "calculado_em": "2026-12-27T15:58:27+00:00",
       "modelo_versao": "baseline-lognormal-v0",
       "gatilho": "agendado"
     }
